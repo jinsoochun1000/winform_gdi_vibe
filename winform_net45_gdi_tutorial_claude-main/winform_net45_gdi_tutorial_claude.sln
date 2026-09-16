@@ -1,0 +1,22 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30114.105
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "winform_net45_gdi_tutorial_claude", "winform_net45_gdi_tutorial_claude\winform_net45_gdi_tutorial_claude.csproj", "{B83155FB-7A64-48B2-A16F-E9428FDDE7BD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B83155FB-7A64-48B2-A16F-E9428FDDE7BD}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+		{B83155FB-7A64-48B2-A16F-E9428FDDE7BD}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+		{B83155FB-7A64-48B2-A16F-E9428FDDE7BD}.Release|Any CPU.ActiveCfg = Release|AnyCPU
+		{B83155FB-7A64-48B2-A16F-E9428FDDE7BD}.Release|Any CPU.Build.0 = Release|AnyCPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

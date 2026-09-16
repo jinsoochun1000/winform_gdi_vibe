@@ -1,0 +1,13 @@
+# Visual Studio / Rider 캐시
+.vs/
+.idea/
+
+# 빌드 산출물 폴더
+bin/
+obj/
+
+# 사용자 설정 파일
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
