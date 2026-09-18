@@ -1,9 +1,16 @@
-### GDI+ 샘플코드 학습용 프로젝트 생성
+GDI+ 샘플코드 학습용 프로젝트 생성
+
 - 아키텍트 : C#, WinForm   .NET 10
 - 기능 : GDI+ 기능을 확인할 수 있는 샘플코드를 생성하여 학습하도록 하는 기능 
 - 프로젝트명 : winform_net100_gdi_tutorial_antigravity
 
 - AI Model : Gemini 3.8 Flash High Fast 
+
+
+
+보관용
+
+https://dotnet.microsoft.com/ko-kr/download/visual-studio-sdks?cid=getdotnetsdk
 
 ### GDI+ 샘플코드 학습용 프로젝트 생성
 - 기능 : GDI+ 기능을 확인할 수 있는 샘플코드를 생성하여 학습하도록 하는 기능 
@@ -12,6 +19,7 @@
 - 프로젝트명 : winform_net10_gdi_tutorial_codex
 
 GPT-6 Astra Light
+
 
 5.6 Terra Medium
 winform_net10_gdi_tutorial_codex
@@ -35,5 +43,13 @@ WinForm  .NET 10
 # 산업현장 물탱크 수위 모니터링 프로그램, C#인 프로젝트를 React로 마이그레이션
 
 
-cd c:\Data\github_com\winform_gdi_tutorial\antigravity_net100
-dotnet run --project winform_net100_gdi_tutorial_antigravity
+# 산업현장 물탱크 수위 모니터링 프로그램
+- 아키텍트 : C#, WinForm, .NET 10, GDI+ 
+- 기능1 : 물탱크 수위측정으로 물탱크 3개 배치
+- 기능2 : 수위가 0~100% 까지 변화하는 TrackBar 배치
+- 기능3 : 수위 변화값(TrackBar)과 물탱크의 수위 표시가 연동, 수위 표시기능
+
+- AI Tool : Antigravity DeskTop App 
+- AI Model : Gemini 3.8 Flash High Fast 
+
+
