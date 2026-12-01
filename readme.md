@@ -1,16 +1,11 @@
-GDI+ 샘플코드 학습용 프로젝트 생성
-
+### GDI+ 샘플코드 학습용 프로젝트 생성
 - 아키텍트 : C#, WinForm   .NET 10
 - 기능 : GDI+ 기능을 확인할 수 있는 샘플코드를 생성하여 학습하도록 하는 기능 
 - 프로젝트명 : winform_net100_gdi_tutorial_antigravity
-
 - AI Model : Gemini 3.8 Flash High Fast 
 
-
-
-보관용
-
-https://dotnet.microsoft.com/ko-kr/download/visual-studio-sdks?cid=getdotnetsdk
+### 보관용
+- https://dotnet.microsoft.com/ko-kr/download/visual-studio-sdks?cid=getdotnetsdk
 
 ### GDI+ 샘플코드 학습용 프로젝트 생성
 - 기능 : GDI+ 기능을 확인할 수 있는 샘플코드를 생성하여 학습하도록 하는 기능 
@@ -18,19 +13,16 @@ https://dotnet.microsoft.com/ko-kr/download/visual-studio-sdks?cid=getdotnetsdk
 - 프로젝트 타입 : WinForm   .NET 10
 - 프로젝트명 : winform_net10_gdi_tutorial_codex
 
-GPT-6 Astra Light
-
-
-5.6 Terra Medium
-winform_net10_gdi_tutorial_codex
-winform_net48_gdi_tutorial_codex
-winform_net10_gdi_tutorial_cursor
+### GPT-6 Astra Light
+- 5.6 Terra Medium
+- winform_net10_gdi_tutorial_codex
+- winform_net48_gdi_tutorial_codex
+- winform_net10_gdi_tutorial_cursor
 - Framework : .NET Framework 4.5.x
-WinForm  .NET 10 
+- WinForm  .NET 10 
 
- 솔루션, 프로젝트명을 winform_net48_gdi_tutorial_codex 로 변경하고, Framework 4.8 교체 하시오 
- 솔루션, 프로젝트명을 winform_net10_gdi_tutorial_claude 로 변경하시오. (모두 영문 소문자와 언더바)
-
+##### 솔루션, 프로젝트명을 winform_net48_gdi_tutorial_codex 로 변경하고, Framework 4.8 교체 하시오 
+##### 솔루션, 프로젝트명을 winform_net10_gdi_tutorial_claude 로 변경하시오. (모두 영문 소문자와 언더바)
 
 # 산업현장 물탱크 수위 모니터링 프로그램
 - 기능1 : 물탱크 수위측정으로 물탱크 1개 배치
