@@ -1,7 +1,0 @@
-bin/
-obj/
-.vs/
-*.user
-*.suo
-self-test-results.txt
-.build-profile/
