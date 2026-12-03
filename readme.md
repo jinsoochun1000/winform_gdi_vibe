@@ -1,5 +1,7 @@
 # winform_gdi_vibe — 개발자 가이드
 
+![산업현장 물탱크 수위 모니터링 시스템 (antigravity_tank_level)](antigravity_tank_level/screen_shot_2026-09-18%20181950.png)
+
 C# **WinForms + GDI+(System.Drawing)** 학습용 샘플 프로젝트 모음입니다.
 같은 요구사항(“GDI+ 기능을 확인할 수 있는 샘플코드 학습 프로그램”, “물탱크 수위 모니터링”)을 여러 AI 코딩 도구(Claude, Codex, Cursor, Antigravity)로 각각 생성하여, **결과물의 구조·품질을 비교**하고 **GDI+를 학습**하는 것이 목적입니다.
 
